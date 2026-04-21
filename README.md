@@ -28,7 +28,7 @@
 
 ```sh
 # 1. Clone the repo
-git clone https://github.com/salahalaya/netbsd-hardening.git
+git clone https://github.com/salahalaya/NetBSD-Hardening-Script.git
 cd netbsd-hardening
 
 # 2. Make scripts executable
